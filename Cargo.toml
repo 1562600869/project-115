@@ -1,0 +1,15 @@
+[package]
+name = "screenshot-tool"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+egui = "0.28"
+eframe = { version = "0.28", features = ["default"] }
+xcap = "0.5"
+chrono = "0.4"
+dirs = "5.0"
+global-hotkey = "0.6"
+tray-icon = "0.19"
+image = { version = "0.25", features = ["png"] }
+rfd = "0.14"
